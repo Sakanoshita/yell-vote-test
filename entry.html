@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山田 花子 No.1 | ミス〇〇大学コンテスト2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ナビ -->
+  <nav class="entry-nav">
+    <a href="index.html" class="entry-nav__back">← Back</a>
+    <div class="entry-nav__logo">
+      <img src="https://placehold.co/80x26/1a1a1a/ffffff?text=YELL+VOTE" alt="YELL VOTE">
+    </div>
+  </nav>
+
+  <!-- プロフィール -->
+  <section class="profile">
+    <div class="profile__visual">
+      <div class="profile__img-col">
+        <img src="https://placehold.co/800x1120/ede8e4/9e8880?text=宣材写真" alt="山田 花子">
+      </div>
+      <div class="profile__info-col">
+        <p class="profile__no">MISS — No. 1</p>
+        <h1 class="profile__name">山田<br>花子</h1>
+        <p class="profile__ruby">やまだ はなこ</p>
+
+        <dl class="profile__data">
+          <dt>DEPARTMENT</dt>
+          <dd>文学部 日本文学科 3年</dd>
+          <dt>HOMETOWN</dt>
+          <dd>東京都</dd>
+          <dt>HOBBY</dt>
+          <dd>読書、カフェ巡り、写真</dd>
+          <dt>SKILL</dt>
+          <dd>ピアノ、料理</dd>
+          <dt>DREAM</dt>
+          <dd>子どもたちに関わる仕事をしたい</dd>
+        </dl>
+
+        <button class="vote-btn vote-btn--large" data-id="miss-1" data-cat="miss" onclick="handleVote(this)">Vote</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宣材写真 -->
+  <section class="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__en">Photo</span>
+        <span class="section-head__line"></span>
+      </div>
+      <div class="gallery__grid">
+        <img src="https://placehold.co/400x560/ede8e4/9e8880?text=Photo+1" alt="">
+        <img src="https://placehold.co/400x560/e8e4ed/8e809e?text=Photo+2" alt="">
+        <img src="https://placehold.co/400x560/e4edea/809e8e?text=Photo+3" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- 100の質問 -->
+  <section class="interview">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__en">Interview</span>
+        <span class="section-head__line"></span>
+      </div>
+      <span class="interview__lead">100 Questions</span>
+      <dl class="interview__list">
+        <dt>Q01. 自己紹介をどうぞ！</dt>
+        <dd>文学部3年の山田花子です。本と珈琲が大好きな普通の女子大生です。よろしくお願いします！</dd>
+
+        <dt>Q02. コンテストに応募した理由は？</dt>
+        <dd>自分を変えたいと思って。少し勇気を出して挑戦することにしました。</dd>
+
+        <dt>Q03. 大学生活で一番の思い出は？</dt>
+        <dd>ゼミの仲間と行った卒論合宿です。みんなで深夜まで語り合いました。</dd>
+
+        <dt>Q04. 好きな食べ物は？</dt>
+        <dd>パスタ全般！特にカルボナーラが大好きです。</dd>
+
+        <dt>Q05. 休日は何をして過ごしますか？</dt>
+        <dd>お気に入りのカフェで本を読んだり、友達と散歩したりしています。</dd>
+
+        <dt>Q06. 最近ハマっていることは？</dt>
+        <dd>フィルムカメラです。レトロな質感の写真が好きで、週末によく撮影に出かけます。</dd>
+
+        <dt>Q07. 座右の銘は？</dt>
+        <dd>「一期一会」。全ての出会いを大切にしています。</dd>
+
+        <dt>Q08 〜 Q100.</dt>
+        <dd style="color:#aaa;">（続く）</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 他のエントリー者 -->
+  <section class="other">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__en">Other Finalists</span>
+        <span class="section-head__line"></span>
+      </div>
+
+      <p class="other__cat">Miss</p>
+      <div class="finalists__grid" style="margin-bottom: 40px;">
+        <article class="fcard fcard--current">
+          <div class="fcard__img-wrap">
+            <img src="https://placehold.co/400x560/ede8e4/9e8880?text=No.1" alt="">
+            <span class="fcard__no">No.1</span>
+          </div>
+          <div class="fcard__body">
+            <p class="fcard__name">山田 花子</p>
+            <p class="fcard__dept">文学部 3年</p>
+          </div>
+        </article>
+        <article class="fcard">
+          <a href="entry.html" class="fcard__link">
+            <div class="fcard__img-wrap">
+              <img src="https://placehold.co/400x560/e4e8ed/808a9e?text=No.2" alt="">
+              <span class="fcard__no">No.2</span>
+            </div>
+            <div class="fcard__body">
+              <p class="fcard__name">鈴木 美咲</p>
+              <p class="fcard__dept">経済学部 2年</p>
+            </div>
+          </a>
+        </article>
+        <article class="fcard">
+          <a href="entry.html" class="fcard__link">
+            <div class="fcard__img-wrap">
+              <img src="https://placehold.co/400x560/e8ede4/8a9e80?text=No.3" alt="">
+              <span class="fcard__no">No.3</span>
+            </div>
+            <div class="fcard__body">
+              <p class="fcard__name">佐藤 さくら</p>
+              <p class="fcard__dept">法学部 1年</p>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <p class="other__cat">Mister</p>
+      <div class="finalists__grid">
+        <article class="fcard">
+          <a href="entry.html" class="fcard__link">
+            <div class="fcard__img-wrap">
+              <img src="https://placehold.co/400x560/e4eaf5/7080b0?text=No.1" alt="">
+              <span class="fcard__no">No.1</span>
+            </div>
+            <div class="fcard__body">
+              <p class="fcard__name">田中 蓮</p>
+              <p class="fcard__dept">理工学部 3年</p>
+            </div>
+          </a>
+        </article>
+        <article class="fcard">
+          <a href="entry.html" class="fcard__link">
+            <div class="fcard__img-wrap">
+              <img src="https://placehold.co/400x560/f5f0e4/b0a070?text=No.2" alt="">
+              <span class="fcard__no">No.2</span>
+            </div>
+            <div class="fcard__body">
+              <p class="fcard__name">伊藤 颯</p>
+              <p class="fcard__dept">商学部 2年</p>
+            </div>
+          </a>
+        </article>
+        <article class="fcard">
+          <a href="entry.html" class="fcard__link">
+            <div class="fcard__img-wrap">
+              <img src="https://placehold.co/400x560/f5e4e4/b07070?text=No.3" alt="">
+              <span class="fcard__no">No.3</span>
+            </div>
+            <div class="fcard__body">
+              <p class="fcard__name">渡辺 大翔</p>
+              <p class="fcard__dept">医学部 4年</p>
+            </div>
+          </a>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <img src="https://placehold.co/100x34/ffffff/1a1a1a?text=YELL+VOTE" alt="YELL VOTE" class="footer__logo">
+      <nav class="footer__nav">
+        <a href="#">利用規約</a>
+        <a href="#">プライバシーポリシー</a>
+        <a href="#">特定商取引法に基づく表示</a>
+      </nav>
+      <p class="footer__copy">© 2026 YELL CAMPUS Inc.</p>
+    </div>
+  </footer>
+
+  <!-- モーダル -->
+  <div class="overlay" id="overlay" onclick="closeModal()"></div>
+  <div class="modal" id="modal">
+    <button class="modal__close" onclick="closeModal()">✕</button>
+    <p class="modal__eyebrow" id="modalCat">MISS</p>
+    <p class="modal__name" id="modalName">山田 花子</p>
+    <p class="modal__sub">に投票しますか？</p>
+    <button class="modal__vote-btn" onclick="confirmVote()">投票する</button>
+    <button class="modal__cancel" onclick="closeModal()">キャンセル</button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="vote.js"></script>
+</body>
+</html>
